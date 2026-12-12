@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EIT job board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* layout: one column, sticky filter bar, a stack of posting cards; hi-vis orange marks what is new or needs action */
+  --bg:#F3F5F4; --surface:#FFFFFF; --ink:#15211D; --muted:#5C6B66; --line:#D9E0DD;
+  --accent:#C8500A; --accent-ink:#FFFFFF; --chip:#E8EDEB;
+  --good:#1F7A4D; --good-bg:#DDF1E6; --warn:#8A5A00; --warn-bg:#FBEBC5; --bad:#A3271F; --bad-bg:#F8DAD6; --info:#1D5A8C; --info-bg:#DCEAF6;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif; --body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#111816; --surface:#1A2320; --ink:#E7EEEB; --muted:#9AA9A4; --line:#2E3A36; --accent:#F0813A; --accent-ink:#1A0E05; --chip:#25302C;
+  --good:#7FD3A6; --good-bg:#173527; --warn:#F0C766; --warn-bg:#3A2F10; --bad:#F2A19A; --bad-bg:#40201D; --info:#9CC8EE; --info-bg:#172E42;}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#111816; --surface:#1A2320; --ink:#E7EEEB; --muted:#9AA9A4; --line:#2E3A36; --accent:#F0813A; --accent-ink:#1A0E05; --chip:#25302C;
+  --good:#7FD3A6; --good-bg:#173527; --warn:#F0C766; --warn-bg:#3A2F10; --bad:#F2A19A; --bad-bg:#40201D; --info:#9CC8EE; --info-bg:#172E42;}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:22px 0 10px}
+.top h1{font:700 28px/1.1 var(--display);margin:0;letter-spacing:-.01em;text-wrap:balance}
+.top p{margin:6px 0 0;color:var(--muted);max-width:65ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.stats li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:118px}
+.stats b{display:block;font:700 22px/1 var(--display);font-variant-numeric:tabular-nums}
+.stats span{font-size:12.5px;color:var(--muted)}
+.stats li.hot b{color:var(--accent)}
+</style>
+<header class="top wrap">
+  <h1>EIT job board</h1>
+  <p>Engineer-in-training and new-grad engineering postings in Alberta. Open a posting, then set its status so you always know where each application stands.</p>
+  <ul class="stats" aria-label="Summary">
+    <li><b id="st-open">–</b><span>open postings</span></li>
+    <li class="hot"><b id="st-new">–</b><span>new this week</span></li>
+    <li><b id="st-saved">–</b><span>saved or in progress</span></li>
+    <li><b id="st-applied">–</b><span>applied</span></li>
+    <li><b id="st-interview">–</b><span>interviews and offers</span></li>
+  </ul>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar input[type=search]{flex:1 1 220px;min-width:0}
+.bar input,.bar select,.field input,.field select,.card select,.card textarea{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:7px 9px}
+.bar select{flex:0 1 auto;max-width:100%}
+.note{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.banner{margin:12px 0 0;padding:9px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn);font-size:14px}
+.banner[hidden]{display:none}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <input type="search" id="q" placeholder="Search company, title or note" aria-label="Search postings">
+    <select id="f-show" aria-label="Which postings to show">
+      <option value="open">To apply to</option>
+      <option value="new">New this week</option>
+      <option value="saved">Saved or in progress</option>
+      <option value="applied">Applied, interview, offer</option>
+      <option value="all">Everything</option>
+    </select>
+    <select id="f-field" aria-label="Field"><option value="">All fields</option></select>
+    <select id="f-area" aria-label="City"><option value="">All cities</option></select>
+    <select id="f-sort" aria-label="Sort">
+      <option value="new">Newest first</option>
+      <option value="close">Closing soonest</option>
+      <option value="company">Company A to Z</option>
+    </select>
+  </div>
+</div>
+
+<style>
+main{padding:4px 0 40px}
+.list{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:9px;padding:13px 14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,230px);gap:10px 18px}
+.card.s-saved,.card.s-progress{border-left-color:var(--warn)}
+.card.s-applied{border-left-color:var(--info)}
+.card.s-interview,.card.s-offer{border-left-color:var(--good)}
+.card.s-rejected,.card.s-skip,.card.s-closed{border-left-color:var(--muted);opacity:.72}
+.card h2{font:700 17px/1.25 var(--display);margin:0;overflow-wrap:anywhere}
+.card .co{margin:2px 0 0;color:var(--muted);overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0;padding:0;list-style:none}
+.tags li{font-size:12.5px;background:var(--chip);border-radius:999px;padding:2px 9px}
+.tags li.new{background:var(--accent);color:var(--accent-ink);font-weight:600}
+.tags li.soon{background:var(--warn-bg);color:var(--warn);font-weight:600}
+.tags li.gone{background:var(--bad-bg);color:var(--bad);font-weight:600}
+.card .memo{margin:8px 0 0;font-size:13.5px;color:var(--muted);overflow-wrap:anywhere}
+.side{display:flex;flex-direction:column;gap:7px;min-width:0}
+.side label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+.card select,.card textarea{width:100%}
+.card textarea{resize:vertical;min-height:38px;font-size:13.5px}
+.card select.v-saved,.card select.v-progress{background:var(--warn-bg);color:var(--warn);border-color:transparent;font-weight:600}
+.card select.v-applied{background:var(--info-bg);color:var(--info);border-color:transparent;font-weight:600}
+.card select.v-interview,.card select.v-offer{background:var(--good-bg);color:var(--good);border-color:transparent;font-weight:600}
+.card select.v-rejected{background:var(--bad-bg);color:var(--bad);border-color:transparent;font-weight:600}
+a.open{display:inline-block;margin-top:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;border-radius:7px;padding:6px 12px;font-size:14px}
+a.open.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.empty{padding:26px 14px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:9px}
+@media (max-width:640px){.card{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+  <p class="note" id="updated">Loading postings…</p>
+  <div class="banner" id="banner" role="status" hidden></div>
+  <div class="list" id="list" aria-live="polite"></div>
+
+<style>
+details.add{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:10px 14px}
+details.add summary{cursor:pointer;font-weight:600}
+.field{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:12px}
+.field label{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:3px;min-width:0}
+.field input,.field select{width:100%}
+.btn{margin-top:12px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:7px;padding:8px 14px;font-weight:600;cursor:pointer}
+.btn[disabled]{opacity:.5;cursor:default}
+.foot{margin-top:18px;font-size:13px;color:var(--muted);max-width:70ch}
+</style>
+  <details class="add" id="add-box">
+    <summary>Add a posting you found yourself</summary>
+    <form id="add-form">
+      <div class="field">
+        <label>Company<input id="a-company" required maxlength="80"></label>
+        <label>Job title<input id="a-title" required maxlength="120"></label>
+        <label>City<input id="a-city" maxlength="60" placeholder="Calgary"></label>
+        <label>Link to the posting<input id="a-url" type="url" maxlength="400" placeholder="https://"></label>
+        <label>Closing date, if known<input id="a-closes" type="date"></label>
+      </div>
+      <button class="btn" type="submit" id="a-save">Add posting</button>
+    </form>
+  </details>
+  <details class="add">
+    <summary>Back up or move your statuses and notes</summary>
+    <p class="note">Your statuses, notes and added postings are saved in this browser on this device. Download a backup to keep a copy or to move them to another device.</p>
+    <button class="btn" type="button" id="backup">Download a backup</button>
+    <label class="note" style="display:block;margin-top:12px">Restore from a backup file <input type="file" id="restore" accept="application/json,.json"></label>
+  </details>
+  <p class="foot">Postings are checked once a day from Adzuna job listings, so a posting can close before this list catches up. Open the posting to confirm it is still accepting applications, and choose Posting closed if it is gone.</p>
+</main>
+
+<script>
+(function(){
+"use strict";
+var STATUSES=[["","Not started"],["saved","Saved"],["progress","In progress"],["applied","Applied"],["interview","Interview"],["offer","Offer"],["rejected","Rejected"],["skip","Not for me"],["closed","Posting closed"]];
+var DAY=86400000, K_TRACK="eit-board-tracking-v1", K_OWN="eit-board-own-v1";
+var jobs=new Map(), track=new Map(), cards=new Map(), feed=[], own=[];
+var loaded=false, dirty=false, storageOk=true;
+var $=function(id){return document.getElementById(id)};
+var list=$("list"), banner=$("banner");
+
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function say(msg){if(msg){banner.textContent=msg;banner.hidden=false}else{banner.hidden=true}}
+function str(v){return typeof v==="string"?v:(v==null?"":String(v))}
+function day(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(str(s));return m?new Date(+m[1],+m[2]-1,+m[3]).getTime():NaN}
+function fmt(s){var t=day(s);return isNaN(t)?"":new Date(t).toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})}
+function today(){var d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime()}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function statusOf(id){var t=track.get(id);return t?str(t.status):""}
+function isNew(j){var t=day(j.foundOn);return !isNaN(t)&&today()-t<7*DAY}
+function daysLeft(j){var t=day(j.closes);return isNaN(t)?null:Math.round((t-today())/DAY)}
+function isOpen(j,s){if(j.active===false)return false;var d=daysLeft(j);if(d!==null&&d<0)return false;return s!=="rejected"&&s!=="skip"&&s!=="closed"}
+
+function read(key,fallback){try{var v=JSON.parse(localStorage.getItem(key)||"null");return v==null?fallback:v}catch(e){storageOk=false;return fallback}}
+function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch(e){storageOk=false;say("This browser is not saving your changes (private browsing can cause this). Use Download a backup before you close the page.");return false}}
+function persist(){var o={};track.forEach(function(v,k){o[k]=v});write(K_TRACK,o);write(K_OWN,own)}
+function rebuild(){jobs.clear();feed.concat(own).forEach(function(j){if(j&&str(j.id))jobs.set(str(j.id),j)})}
+
+function link(j){
+  var u=str(j.url);
+  if(u.indexOf("https://")===0)return {href:u,label:"Open posting",alt:false};
+  return {href:"https://www.google.com/search?q="+encodeURIComponent(str(j.company)+" "+str(j.title)+" "+str(j.city)),label:"Search for this posting",alt:true};
+}
+
+function build(id){
+  var c=el("article","card");c.dataset.id=id;
+  var main=el("div"), h=el("h2"), co=el("p","co"), tags=el("ul","tags"), memo=el("p","memo"), a=el("a","open");
+  a.target="_blank";a.rel="noopener noreferrer";
+  main.append(h,co,tags,memo,a);
+  var side=el("div","side");
+  var l1=el("label",null,"Application status"), sel=el("select");sel.id="s-"+id;
+  STATUSES.forEach(function(s){var o=el("option",null,s[1]);o.value=s[0];sel.append(o)});
+  l1.append(sel);
+  var l2=el("label",null,"Your notes"), ta=el("textarea");ta.id="n-"+id;ta.rows=2;ta.maxLength=1000;ta.placeholder="Contact, date applied, follow-up";
+  l2.append(ta);
+  var when=el("span","memo");when.style.margin="0";
+  side.append(l1,l2,when);
+  c.append(main,side);
+  sel.addEventListener("change",function(){save(id,{status:sel.value})});
+  ta.addEventListener("change",function(){save(id,{notes:ta.value})});
+  var card={root:c,h:h,co:co,tags:tags,memo:memo,a:a,sel:sel,ta:ta,when:when};
+  cards.set(id,card);return card;
+}
+
+function patch(id){
+  var j=jobs.get(id);if(!j)return;
+  var card=cards.get(id)||build(id), t=track.get(id)||{}, s=str(t.status);
+  card.h.textContent=str(j.title)||"Untitled posting";
+  card.co.textContent=[str(j.company),str(j.city)].filter(Boolean).join(" · ");
+  card.tags.textContent="";
+  function tag(text,cls){if(text)card.tags.append(el("li",cls||null,text))}
+  if(isNew(j))tag("New","new");
+  var d=daysLeft(j);
+  if(j.active===false||(d!==null&&d<0))tag("Closed","gone");
+  else if(d!==null)tag(d===0?"Closes today":"Closes "+fmt(j.closes),d<=7?"soon":null);
+  tag(str(j.field));tag(str(j.exp));tag(str(j.salary));
+  if(str(j.posted))tag("Posted "+str(j.posted));
+  if(str(j.source))tag("via "+str(j.source));
+  card.memo.textContent=str(j.note);card.memo.hidden=!str(j.note);
+  var L=link(j);card.a.href=L.href;card.a.textContent=L.label;card.a.className="open"+(L.alt?" alt":"");
+  card.root.className="card"+(s?" s-"+s:"");
+  if(document.activeElement!==card.sel)card.sel.value=s;
+  card.sel.className=s?"v-"+s:"";
+  if(document.activeElement!==card.ta)card.ta.value=str(t.notes);
+  var bits=[];if(str(t.appliedOn))bits.push("Applied "+fmt(t.appliedOn));if(str(j.foundOn))bits.push("Found "+fmt(j.foundOn));
+  card.when.textContent=bits.join(" · ");
+}
+
+function visible(){
+  var q=$("q").value.trim().toLowerCase(), show=$("f-show").value, field=$("f-field").value, area=$("f-area").value, sort=$("f-sort").value, out=[];
+  jobs.forEach(function(j,id){
+    var s=statusOf(id), open=isOpen(j,s);
+    if(show==="open"&&!(open&&s!=="applied"&&s!=="interview"&&s!=="offer"))return;
+    if(show==="new"&&!(open&&isNew(j)))return;
+    if(show==="saved"&&s!=="saved"&&s!=="progress")return;
+    if(show==="applied"&&s!=="applied"&&s!=="interview"&&s!=="offer")return;
+    if(field&&str(j.field)!==field)return;
+    if(area&&str(j.area)!==area)return;
+    if(q){var t=track.get(id)||{};if([j.company,j.title,j.city,j.field,j.note,t.notes].map(str).join(" ").toLowerCase().indexOf(q)<0)return}
+    out.push(id);
+  });
+  function co(id){return str(jobs.get(id).company).toLowerCase()}
+  out.sort(function(a,b){
+    var A=jobs.get(a),B=jobs.get(b),r=0;
+    if(sort==="new")r=(day(B.foundOn)||0)-(day(A.foundOn)||0);
+    else if(sort==="close"){var x=daysLeft(A),y=daysLeft(B);r=(x===null?1e9:x)-(y===null?1e9:y)}
+    return r||co(a).localeCompare(co(b))||str(A.title).localeCompare(str(B.title));
+  });
+  return out;
+}
+
+function options(selId,key,first){
+  var sel=$(selId), cur=sel.value, set=new Set();
+  jobs.forEach(function(j){if(str(j[key]))set.add(str(j[key]))});
+  var want=[""].concat(Array.from(set).sort()), have=Array.from(sel.options).map(function(o){return o.value});
+  if(want.join("|")===have.join("|"))return;
+  sel.textContent="";
+  want.forEach(function(v){var o=el("option",null,v||first);o.value=v;sel.append(o)});
+  sel.value=set.has(cur)?cur:"";
+}
+
+function stats(){
+  var open=0,nw=0,saved=0,applied=0,inter=0;
+  jobs.forEach(function(j,id){var s=statusOf(id);
+    if(isOpen(j,s)&&s!=="applied"&&s!=="interview"&&s!=="offer"){open++;if(isNew(j))nw++}
+    if(s==="saved"||s==="progress")saved++;if(s==="applied")applied++;if(s==="interview"||s==="offer")inter++});
+  $("st-open").textContent=open;$("st-new").textContent=nw;$("st-saved").textContent=saved;$("st-applied").textContent=applied;$("st-interview").textContent=inter;
+}
+
+function render(){
+  if(list.contains(document.activeElement)){dirty=true;stats();return}
+  dirty=false;
+  options("f-field","field","All fields");options("f-area","area","All cities");
+  var ids=visible();
+  cards.forEach(function(card,id){if(!jobs.has(id)){card.root.remove();cards.delete(id)}});
+  var old=list.querySelector(".empty");if(old)old.remove();
+  var keep=new Set(ids);
+  cards.forEach(function(card,id){if(!keep.has(id)&&card.root.parentNode)card.root.remove()});
+  ids.forEach(function(id,i){patch(id);var node=cards.get(id).root;if(list.children[i]!==node)list.insertBefore(node,list.children[i]||null)});
+  if(!ids.length&&loaded)list.append(el("div","empty",jobs.size?"No postings match these filters. Choose Everything to see the full list.":"No postings yet. They appear here after the next daily update."));
+  stats();
+}
+list.addEventListener("focusout",function(){setTimeout(function(){if(dirty)render()},0)});
+["q","f-show","f-field","f-area","f-sort"].forEach(function(id){$(id).addEventListener("input",render)});
+
+function save(id,change){
+  var cur=Object.assign({status:"",notes:"",appliedOn:""},track.get(id)||{},change);
+  if(change.status==="applied"&&!cur.appliedOn)cur.appliedOn=iso(new Date());
+  track.set(id,cur);persist();patch(id);stats();
+}
+
+$("add-form").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var url=$("a-url").value.trim();
+  if(url&&url.indexOf("https://")!==0){say("The link has to start with https://");return}
+  var city=$("a-city").value.trim(), low=city.toLowerCase();
+  own.push({id:"me-"+Date.now().toString(36),company:$("a-company").value.trim(),title:$("a-title").value.trim(),city:city,area:low.indexOf("calgary")>=0?"Calgary":low.indexOf("edmonton")>=0?"Edmonton":(city?"Other":""),field:"Added by you",url:url,source:"you",closes:$("a-closes").value,foundOn:iso(new Date()),active:true});
+  persist();rebuild();ev.target.reset();$("add-box").open=false;if(storageOk)say("");render();
+});
+
+$("backup").addEventListener("click",function(){
+  var o={};track.forEach(function(v,k){o[k]=v});
+  var blob=new Blob([JSON.stringify({savedOn:iso(new Date()),tracking:o,own:own},null,1)],{type:"application/json"});
+  var a=el("a");a.href=URL.createObjectURL(blob);a.download="eit-job-board-backup-"+iso(new Date())+".json";
+  document.body.append(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000);
+});
+$("restore").addEventListener("change",function(ev){
+  var file=ev.target.files[0];if(!file)return;
+  file.text().then(function(text){
+    var data=JSON.parse(text);
+    if(!data||typeof data.tracking!=="object")throw new Error("not a backup");
+    Object.keys(data.tracking).forEach(function(k){track.set(k,data.tracking[k])});
+    var have=new Set(own.map(function(j){return j.id}));
+    (Array.isArray(data.own)?data.own:[]).forEach(function(j){if(j&&j.id&&!have.has(j.id))own.push(j)});
+    persist();rebuild();say("");render();
+  }).catch(function(){say("That file is not a job board backup. Choose a file saved with Download a backup.")});
+  ev.target.value="";
+});
+
+var saved=read(K_TRACK,{});Object.keys(saved).forEach(function(k){track.set(k,saved[k])});
+own=read(K_OWN,[]);if(!Array.isArray(own))own=[];
+fetch("jobs.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(data){
+  feed=Array.isArray(data.jobs)?data.jobs:[];loaded=true;rebuild();
+  var when=fmt(data.lastChecked);
+  $("updated").textContent=when?"Last checked for new postings on "+when+(str(data.lastResult)?" ("+str(data.lastResult)+").":"."):"";
+  render();
+}).catch(function(){
+  loaded=true;rebuild();$("updated").textContent="";
+  say("The list of postings could not be loaded. Check your connection and reload the page.");render();
+});
+})();
+</script>
+</body>
+</html>
