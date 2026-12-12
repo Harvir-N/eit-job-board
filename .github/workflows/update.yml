@@ -1,0 +1,32 @@
+name: Update job board
+
+on:
+  schedule:
+    - cron: "17 12 * * *"   # every day at 12:17 UTC (about 5 or 6 am in Alberta)
+  workflow_dispatch:          # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-jobs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Search for new postings
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+        run: python3 update_jobs.py
+      - name: Save the updated list
+        run: |
+          git config user.name "job-board-bot"
+          git config user.email "job-board-bot@users.noreply.github.com"
+          git add jobs.json
+          git diff --cached --quiet || git commit -m "Update job postings"
+          git push
