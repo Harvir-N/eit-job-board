@@ -1,6 +1,6 @@
 {
  "lastChecked": "2026-12-16",
- "lastResult": "2 new, 0 marked closed",
+ "lastResult": "3 new, 0 marked closed",
  "jobs": [
   {
    "id": "arup-grad-civil-calgary",
@@ -1043,6 +1043,55 @@
    "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 15, 2026"
+  },
+  {
+   "id": "adz-6006192408",
+   "company": "WSP",
+   "title": "Mechanical Engineer-in-Training, Buildings",
+   "city": "Downtown",
+   "area": "Edmonton",
+   "field": "Mechanical",
+   "url": "https://www.adzuna.ca/details/6006192408?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "active": true,
+   "posted": "Dec 16, 2026",
+   "salary": "$71,700 to $95,200"
+  },
+  {
+   "id": "adz-6006118787",
+   "company": "WSP USA",
+   "title": "Mechanical Engineer-in-Training, Buildings",
+   "city": "Edmonton",
+   "area": "Edmonton",
+   "field": "Mechanical",
+   "url": "https://www.adzuna.ca/details/6006118787?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "active": true,
+   "posted": "Dec 16, 2026"
+  },
+  {
+   "id": "adz-6006048057",
+   "company": "AECOM",
+   "title": "Structural Design Engineer/EIT",
+   "city": "Calgary",
+   "area": "Calgary",
+   "field": "Civil",
+   "url": "https://www.adzuna.ca/details/6006048057?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "active": true,
+   "posted": "Dec 16, 2026"
   }
  ]
 }
