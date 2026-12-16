@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-15",
- "lastResult": "1 new, 0 marked closed",
+ "lastChecked": "2026-12-16",
+ "lastResult": "2 new, 0 marked closed",
  "jobs": [
   {
    "id": "arup-grad-civil-calgary",
@@ -16,7 +16,7 @@
    "exp": "New grad",
    "note": "Civil or relevant engineering degree, 3.0 GPA minimum. Site, drainage and water system design.",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true
   },
   {
@@ -592,7 +592,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -608,7 +608,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -624,7 +624,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 11, 2026"
   },
@@ -688,7 +688,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -704,7 +704,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -720,7 +720,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -736,7 +736,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -768,7 +768,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 6, 2026"
   },
@@ -800,7 +800,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 5, 2026"
   },
@@ -816,7 +816,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 4, 2026"
   },
@@ -832,7 +832,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 1, 2026"
   },
@@ -928,7 +928,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Nov 30, 2026"
   },
@@ -944,7 +944,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Nov 28, 2026"
   },
@@ -976,7 +976,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-14",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 13, 2026"
   },
@@ -992,7 +992,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-14",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -1008,9 +1008,41 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-15",
-   "lastSeen": "2026-12-15",
+   "lastSeen": "2026-12-16",
    "active": true,
    "posted": "Dec 14, 2026"
+  },
+  {
+   "id": "adz-6005846012",
+   "company": "AltaLink",
+   "title": "Engineer-in-training (EIT)",
+   "city": "Calgary",
+   "area": "Calgary",
+   "field": "General",
+   "url": "https://www.adzuna.ca/details/6005846012?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "active": true,
+   "posted": "Dec 15, 2026"
+  },
+  {
+   "id": "adz-6005648237",
+   "company": "WSP Canada",
+   "title": "Mechanical Engineer-in-Training, Buildings",
+   "city": "Edmonton",
+   "area": "Edmonton",
+   "field": "Mechanical",
+   "url": "https://www.adzuna.ca/details/6005648237?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "active": true,
+   "posted": "Dec 15, 2026"
   }
  ]
 }
