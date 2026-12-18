@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-17",
+ "lastChecked": "2026-12-18",
  "lastResult": "3 new, 0 marked closed",
  "jobs": [
   {
@@ -16,7 +16,7 @@
    "exp": "New grad",
    "note": "Civil or relevant engineering degree, 3.0 GPA minimum. Site, drainage and water system design.",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true
   },
   {
@@ -592,7 +592,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -608,7 +608,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -688,7 +688,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -720,7 +720,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -928,7 +928,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Nov 30, 2026"
   },
@@ -976,7 +976,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 13, 2026"
   },
@@ -992,7 +992,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -1008,7 +1008,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-15",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 14, 2026"
   },
@@ -1024,7 +1024,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 15, 2026"
   },
@@ -1040,7 +1040,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 15, 2026"
   },
@@ -1056,7 +1056,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 16, 2026",
    "salary": "$71,700 to $95,200"
@@ -1073,7 +1073,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1089,7 +1089,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1105,7 +1105,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1121,7 +1121,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1137,7 +1137,55 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
+   "active": true,
+   "posted": "Dec 17, 2026"
+  },
+  {
+   "id": "adz-6008031615",
+   "company": "Stantec",
+   "title": "Hydrotechnical Engineer- EIT",
+   "city": "Medicine Hat region",
+   "area": "Other",
+   "field": "Water",
+   "url": "https://www.adzuna.ca/details/6008031615?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "active": true,
+   "posted": "Dec 17, 2026"
+  },
+  {
+   "id": "adz-6008031614",
+   "company": "Stantec",
+   "title": "Hydrotechnical Engineer- EIT",
+   "city": "Lethbridge region",
+   "area": "Other",
+   "field": "Water",
+   "url": "https://www.adzuna.ca/details/6008031614?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "active": true,
+   "posted": "Dec 17, 2026"
+  },
+  {
+   "id": "adz-6008031613",
+   "company": "Stantec",
+   "title": "Hydrotechnical Engineer- EIT",
+   "city": "Edmonton",
+   "area": "Edmonton",
+   "field": "Water",
+   "url": "https://www.adzuna.ca/details/6008031613?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-18",
+   "lastSeen": "2026-12-18",
    "active": true,
    "posted": "Dec 17, 2026"
   }
