@@ -1,6 +1,6 @@
 {
- "lastChecked": "2026-12-19",
- "lastResult": "2 new, 1 marked closed",
+ "lastChecked": "2026-12-20",
+ "lastResult": "3 new, 0 marked closed",
  "jobs": [
   {
    "id": "arup-grad-civil-calgary",
@@ -592,7 +592,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -608,7 +608,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 12, 2026"
   },
@@ -720,7 +720,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -928,7 +928,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Nov 30, 2026"
   },
@@ -1024,7 +1024,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 15, 2026"
   },
@@ -1040,7 +1040,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 15, 2026"
   },
@@ -1056,7 +1056,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 16, 2026",
    "salary": "$71,700 to $95,200"
@@ -1073,7 +1073,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1089,7 +1089,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1105,7 +1105,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-17",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1121,7 +1121,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-17",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1137,7 +1137,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-17",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 17, 2026"
   },
@@ -1153,7 +1153,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-18",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 17, 2026"
   },
@@ -1169,7 +1169,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-18",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 17, 2026"
   },
@@ -1185,7 +1185,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-18",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 17, 2026"
   },
@@ -1201,7 +1201,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 18, 2026"
   },
@@ -1217,9 +1217,58 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "active": true,
    "posted": "Dec 18, 2026"
+  },
+  {
+   "id": "adz-6012218317",
+   "company": "Canadian Natural Resources Limited",
+   "title": "Engineer-in-Training, Mechanical",
+   "city": "Calgary Tower",
+   "area": "Calgary",
+   "field": "Mechanical",
+   "url": "https://www.adzuna.ca/details/6012218317?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "active": true,
+   "posted": "Dec 20, 2026"
+  },
+  {
+   "id": "adz-6012216401",
+   "company": "WSP",
+   "title": "Mechanical Engineer-in-Training, Buildings",
+   "city": "Connaught",
+   "area": "Calgary",
+   "field": "Mechanical",
+   "url": "https://www.adzuna.ca/details/6012216401?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "active": true,
+   "posted": "Dec 20, 2026",
+   "salary": "$71,700 to $95,200"
+  },
+  {
+   "id": "adz-6010937971",
+   "company": "Stantec",
+   "title": "Mining Engineer in Training (EIT)",
+   "city": "Calgary",
+   "area": "Calgary",
+   "field": "General",
+   "url": "https://www.adzuna.ca/details/6010937971?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "active": true,
+   "posted": "Dec 19, 2026"
   }
  ]
 }
