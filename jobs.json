@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-25",
+ "lastChecked": "2026-12-26",
  "lastResult": "2 new, 0 marked closed",
  "jobs": [
   {
@@ -736,7 +736,7 @@
    "exp": "New grad",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 9, 2026"
   },
@@ -864,7 +864,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Nov 27, 2026"
   },
@@ -912,7 +912,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Nov 25, 2026"
   },
@@ -928,7 +928,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-12",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Nov 30, 2026"
   },
@@ -1024,7 +1024,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 15, 2026"
   },
@@ -1089,7 +1089,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-16",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1105,7 +1105,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-17",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 16, 2026"
   },
@@ -1153,7 +1153,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 17, 2026"
   },
@@ -1169,7 +1169,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 17, 2026"
   },
@@ -1185,7 +1185,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-18",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 17, 2026"
   },
@@ -1201,7 +1201,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-19",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 18, 2026"
   },
@@ -1249,7 +1249,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-20",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 20, 2026",
    "salary": "$71,700 to $95,200"
@@ -1266,7 +1266,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-20",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 19, 2026"
   },
@@ -1282,7 +1282,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-21",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 20, 2026"
   },
@@ -1298,7 +1298,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-21",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 20, 2026"
   },
@@ -1314,7 +1314,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-21",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 20, 2026"
   },
@@ -1330,7 +1330,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-23",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 23, 2026"
   },
@@ -1346,7 +1346,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-24",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 24, 2026",
    "salary": "$66,560 to $87,360"
@@ -1363,7 +1363,7 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-25",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 25, 2026"
   },
@@ -1379,7 +1379,39 @@
    "exp": "EIT",
    "note": "",
    "foundOn": "2026-12-25",
-   "lastSeen": "2026-12-25",
+   "lastSeen": "2026-12-26",
+   "active": true,
+   "posted": "Dec 25, 2026"
+  },
+  {
+   "id": "adz-6021012912",
+   "company": "Propak Systems Ltd.",
+   "title": "Process Engineer in Training (Gas Compression)",
+   "city": "Airdrie",
+   "area": "Calgary",
+   "field": "Process",
+   "url": "https://www.adzuna.ca/details/6021012912?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "active": true,
+   "posted": "Dec 25, 2026"
+  },
+  {
+   "id": "adz-6020697038",
+   "company": "Wood Group",
+   "title": "Piping EIT",
+   "city": "Zoo",
+   "area": "Calgary",
+   "field": "Mechanical",
+   "url": "https://www.adzuna.ca/details/6020697038?utm_medium=api&utm_source=efa9fa0b",
+   "source": "Adzuna",
+   "exp": "EIT",
+   "note": "",
+   "foundOn": "2026-12-26",
+   "lastSeen": "2026-12-26",
    "active": true,
    "posted": "Dec 25, 2026"
   }
